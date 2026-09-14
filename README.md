@@ -1,8 +1,8 @@
 # CMPortal-Analyses
 
-Analysis notebooks behind CMPortal, a curated database of human iPSC-derived cardiomyocyte (hiPSC-CM) differentiation and maturation protocols. Each study in the literature corpus is recorded as a row of protocol parameters (cell line, Wnt induction and inhibition timing, insulin handling, purification, 2D/3D format, tissue composition) paired with the maturation endpoints that study reported (sarcomere length, cell area, contractile force and stress, calcium flux kinetics, action potential properties, isoform ratios such as MYH7/MYH6).
+Analysis notebooks behind CMPortal, a curated database of human iPSC-derived cardiomyocyte (hiPSC-CM) differentiation protocols with a maturation component. Each study in the literature corpus is recorded as a row of protocol parameters (cell line, Wnt induction and inhibition timing, insulin handling, purification, 2D/3D design, tissue composition) paired with the maturation endpoints that study reported (sarcomere length, cell area, contractile force and stress, calcium flux kinetics, action potential properties, isoform ratios such as MYH7/MYH6).
 
-The notebooks run in order, 0 through 4: each one consumes the output of the previous one.
+The notebooks run in order, 0 through 4.
 
 ## Notebooks
 
